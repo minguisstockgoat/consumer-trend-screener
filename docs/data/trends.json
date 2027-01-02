@@ -2,8 +2,8 @@
   "schema_version": 2,
   "source": "Google Trends Explore",
   "method": "trendspyg browser collector",
-  "updated_at": "2027-01-01T03:04:22Z",
-  "next_batch": 2,
+  "updated_at": "2027-01-02T02:52:45Z",
+  "next_batch": 4,
   "items": {
     "roundlab": {
       "query": "ROUND LAB skincare",
@@ -3049,37 +3049,37 @@
       "query": "Shin Ramyun",
       "geo": "US",
       "geo_label": "미국",
-      "updated_at": "2026-12-28T02:16:27Z",
-      "delta": 6,
+      "updated_at": "2027-01-02T02:48:23Z",
+      "delta": 12,
       "trend": [
-        50,
-        47,
         42,
-        39,
-        45,
-        68,
-        59,
-        24,
+        46,
         51,
-        52,
-        43,
-        46
+        45,
+        73,
+        60,
+        42,
+        44,
+        29,
+        45,
+        50,
+        58
       ],
       "base": [
-        50,
-        48,
-        46,
-        44,
-        43,
-        48,
-        53,
-        49,
-        50,
-        46,
         42,
-        48
+        44,
+        46,
+        46,
+        54,
+        57,
+        55,
+        55,
+        44,
+        40,
+        42,
+        46
       ],
-      "trend_points": 18,
+      "trend_points": 15,
       "global": {
         "query": "Shin Ramyun",
         "updated_at": "2026-12-31T02:55:48Z",
@@ -3677,35 +3677,35 @@
       "query": "Turtle Chips",
       "geo": "US",
       "geo_label": "미국",
-      "updated_at": "2026-12-28T02:16:27Z",
-      "delta": -1,
+      "updated_at": "2027-01-02T02:48:23Z",
+      "delta": -8,
       "trend": [
-        17,
-        21,
-        31,
-        6,
+        16,
+        19,
+        16,
+        18,
         26,
-        25,
-        22,
-        35,
-        20,
-        10,
-        40,
-        40
+        33,
+        38,
+        27,
+        24,
+        27,
+        44,
+        39
       ],
       "base": [
+        16,
+        18,
         17,
-        19,
-        23,
-        19,
-        21,
-        22,
+        17,
         20,
-        27,
-        26,
-        22,
-        26,
-        28
+        23,
+        29,
+        31,
+        30,
+        29,
+        30,
+        34
       ],
       "trend_points": 18,
       "global": {
@@ -4255,37 +4255,37 @@
       "query": "bibigo dumplings",
       "geo": "US",
       "geo_label": "미국",
-      "updated_at": "2026-12-28T02:16:27Z",
-      "delta": -19,
+      "updated_at": "2027-01-02T02:48:23Z",
+      "delta": 5,
       "trend": [
-        53,
-        33,
-        39,
-        31,
-        37,
-        51,
-        62,
-        22,
+        59,
+        54,
+        44,
         41,
+        58,
+        65,
+        33,
+        55,
+        44,
         51,
-        50,
-        40
+        44,
+        52
       ],
       "base": [
+        59,
+        56,
+        52,
+        50,
+        49,
+        52,
+        49,
         53,
-        43,
-        42,
-        39,
-        35,
-        40,
-        45,
-        43,
-        44,
-        44,
-        41,
-        46
+        49,
+        46,
+        48,
+        48
       ],
-      "trend_points": 15,
+      "trend_points": 16,
       "global": {
         "query": "bibigo dumplings",
         "updated_at": "2027-01-01T03:02:36Z",
@@ -4853,37 +4853,37 @@
       "query": "TIRTIR cushion",
       "geo": "US",
       "geo_label": "미국",
-      "updated_at": "2026-12-28T02:16:27Z",
-      "delta": 2,
+      "updated_at": "2027-01-02T02:48:23Z",
+      "delta": 0,
       "trend": [
-        12,
         0,
-        5,
-        0,
-        12,
         0,
         0,
         7,
         0,
-        8,
-        11,
+        0,
+        14,
+        6,
+        0,
+        4,
+        13,
         12
       ],
       "base": [
-        12,
-        6,
-        6,
-        4,
-        4,
-        4,
-        3,
-        5,
+        0,
+        0,
+        0,
         2,
-        4,
+        2,
+        2,
+        5,
+        5,
+        5,
         6,
-        8
+        6,
+        7
       ],
-      "trend_points": 35,
+      "trend_points": 30,
       "global": {
         "query": "TIRTIR cushion",
         "updated_at": "2027-01-01T03:04:22Z",
@@ -5481,92 +5481,84 @@
       "query": "TIRTIR",
       "geo": "JP",
       "geo_label": "일본",
-      "updated_at": "2026-12-28T02:17:21Z",
-      "delta": -10,
+      "updated_at": "2027-01-02T02:49:18Z",
+      "delta": 13,
       "trend": [
+        56,
+        48,
+        44,
+        67,
+        44,
+        52,
+        60,
+        63,
+        51,
+        48,
         42,
-        59,
-        46,
-        36,
-        69,
-        50,
-        54,
-        64,
-        66,
-        54,
-        47,
-        42
+        45
       ],
       "base": [
-        42,
-        50,
+        56,
+        52,
         49,
-        46,
+        54,
+        51,
         52,
-        50,
-        52,
-        59,
-        58,
-        60,
-        58,
-        52
+        56,
+        55,
+        56,
+        56,
+        51,
+        46
       ],
-      "trend_points": 12,
+      "trend_points": 16,
       "global": {
         "query": "TIRTIR",
-        "updated_at": "2026-12-14T10:09:52Z",
+        "updated_at": "2027-01-02T02:51:01Z",
         "series_12m": [
           {
-            "date": "2025-12-14T00:00:00Z",
+            "date": "2025-12-28T00:00:00Z",
             "value": 77
           },
           {
-            "date": "2025-12-21T00:00:00Z",
-            "value": 75
-          },
-          {
-            "date": "2025-12-28T00:00:00Z",
-            "value": 70
-          },
-          {
             "date": "2026-01-04T00:00:00Z",
-            "value": 68
+            "value": 64
           },
           {
             "date": "2026-01-11T00:00:00Z",
-            "value": 63
+            "value": 65
           },
           {
             "date": "2026-01-18T00:00:00Z",
-            "value": 63
+            "value": 64
           },
           {
             "date": "2026-01-25T00:00:00Z",
-            "value": 63
+            "value": 65
           },
           {
             "date": "2026-02-01T00:00:00Z",
-            "value": 67
+            "value": 63
           },
           {
             "date": "2026-02-08T00:00:00Z",
-            "value": 60
+            "value": 57
           },
           {
             "date": "2026-02-15T00:00:00Z",
-            "value": 60
+            "value": 57
           },
           {
             "date": "2026-02-22T00:00:00Z",
-            "value": 60
+            "value": 59
           },
           {
             "date": "2026-03-01T00:00:00Z",
-            "value": 68
+            "value": 62
           },
           {
             "date": "2026-03-08T00:00:00Z",
-            "value": 67
+            "value": 66
           },
           {
             "date": "2026-03-15T00:00:00Z",
@@ -5574,43 +5566,43 @@
           },
           {
             "date": "2026-03-22T00:00:00Z",
-            "value": 75
+            "value": 70
           },
           {
             "date": "2026-03-29T00:00:00Z",
-            "value": 95
+            "value": 96
           },
           {
             "date": "2026-04-05T00:00:00Z",
-            "value": 97
-          },
-          {
-            "date": "2026-04-12T00:00:00Z",
             "value": 100
           },
           {
-            "date": "2026-04-19T00:00:00Z",
+            "date": "2026-04-12T00:00:00Z",
             "value": 95
           },
           {
+            "date": "2026-04-19T00:00:00Z",
+            "value": 85
+          },
+          {
             "date": "2026-04-26T00:00:00Z",
-            "value": 70
+            "value": 75
           },
           {
             "date": "2026-05-03T00:00:00Z",
-            "value": 80
+            "value": 81
           },
           {
             "date": "2026-05-10T00:00:00Z",
-            "value": 92
+            "value": 85
           },
           {
             "date": "2026-05-17T00:00:00Z",
-            "value": 76
+            "value": 74
           },
           {
             "date": "2026-05-24T00:00:00Z",
-            "value": 70
+            "value": 68
           },
           {
             "date": "2026-05-31T00:00:00Z",
@@ -5618,23 +5610,23 @@
           },
           {
             "date": "2026-06-07T00:00:00Z",
-            "value": 70
+            "value": 73
           },
           {
             "date": "2026-06-14T00:00:00Z",
-            "value": 59
+            "value": 60
           },
           {
             "date": "2026-06-21T00:00:00Z",
-            "value": 58
+            "value": 60
           },
           {
             "date": "2026-06-28T00:00:00Z",
-            "value": 58
+            "value": 52
           },
           {
             "date": "2026-07-05T00:00:00Z",
-            "value": 65
+            "value": 53
           },
           {
             "date": "2026-07-12T00:00:00Z",
@@ -5642,7 +5634,7 @@
           },
           {
             "date": "2026-07-19T00:00:00Z",
-            "value": 51
+            "value": 53
           },
           {
             "date": "2026-07-26T00:00:00Z",
@@ -5650,11 +5642,11 @@
           },
           {
             "date": "2026-08-02T00:00:00Z",
-            "value": 50
+            "value": 51
           },
           {
             "date": "2026-08-09T00:00:00Z",
-            "value": 50
+            "value": 51
           },
           {
             "date": "2026-08-16T00:00:00Z",
@@ -5662,19 +5654,19 @@
           },
           {
             "date": "2026-08-23T00:00:00Z",
-            "value": 63
+            "value": 62
           },
           {
             "date": "2026-08-30T00:00:00Z",
-            "value": 59
+            "value": 61
           },
           {
             "date": "2026-09-06T00:00:00Z",
-            "value": 59
+            "value": 58
           },
           {
             "date": "2026-09-13T00:00:00Z",
-            "value": 51
+            "value": 52
           },
           {
             "date": "2026-09-20T00:00:00Z",
@@ -5682,7 +5674,7 @@
           },
           {
             "date": "2026-09-27T00:00:00Z",
-            "value": 52
+            "value": 53
           },
           {
             "date": "2026-10-04T00:00:00Z",
@@ -5690,11 +5682,11 @@
           },
           {
             "date": "2026-10-11T00:00:00Z",
-            "value": 45
+            "value": 46
           },
           {
             "date": "2026-10-18T00:00:00Z",
-            "value": 50
+            "value": 51
           },
           {
             "date": "2026-10-25T00:00:00Z",
@@ -5710,25 +5702,33 @@
           },
           {
             "date": "2026-11-15T00:00:00Z",
-            "value": 55
+            "value": 56
           },
           {
             "date": "2026-11-22T00:00:00Z",
-            "value": 80
+            "value": 64
           },
           {
             "date": "2026-11-29T00:00:00Z",
-            "value": 54
+            "value": 56
           },
           {
             "date": "2026-12-06T00:00:00Z",
             "value": 47
+          },
+          {
+            "date": "2026-12-13T00:00:00Z",
+            "value": 48
+          },
+          {
+            "date": "2026-12-20T00:00:00Z",
+            "value": 52
           }
         ],
         "series_5y": [
           {
             "date": "2022-01-01T00:00:00Z",
-            "value": 5
+            "value": 4
           },
           {
             "date": "2022-02-01T00:00:00Z",
@@ -5760,7 +5760,7 @@
           },
           {
             "date": "2022-09-01T00:00:00Z",
-            "value": 9
+            "value": 10
           },
           {
             "date": "2022-10-01T00:00:00Z",
@@ -5832,15 +5832,15 @@
           },
           {
             "date": "2024-03-01T00:00:00Z",
-            "value": 29
+            "value": 30
           },
           {
             "date": "2024-04-01T00:00:00Z",
-            "value": 40
+            "value": 39
           },
           {
             "date": "2024-05-01T00:00:00Z",
-            "value": 55
+            "value": 58
           },
           {
             "date": "2024-06-01T00:00:00Z",
@@ -5848,51 +5848,51 @@
           },
           {
             "date": "2024-07-01T00:00:00Z",
-            "value": 54
+            "value": 56
           },
           {
             "date": "2024-08-01T00:00:00Z",
-            "value": 52
+            "value": 50
           },
           {
             "date": "2024-09-01T00:00:00Z",
-            "value": 53
+            "value": 51
           },
           {
             "date": "2024-10-01T00:00:00Z",
-            "value": 50
-          },
-          {
-            "date": "2024-11-01T00:00:00Z",
-            "value": 58
-          },
-          {
-            "date": "2024-12-01T00:00:00Z",
-            "value": 57
-          },
-          {
-            "date": "2025-01-01T00:00:00Z",
-            "value": 54
-          },
-          {
-            "date": "2025-02-01T00:00:00Z",
-            "value": 57
-          },
-          {
-            "date": "2025-03-01T00:00:00Z",
-            "value": 58
-          },
-          {
-            "date": "2025-04-01T00:00:00Z",
-            "value": 53
-          },
-          {
-            "date": "2025-05-01T00:00:00Z",
             "value": 52
           },
           {
+            "date": "2024-11-01T00:00:00Z",
+            "value": 61
+          },
+          {
+            "date": "2024-12-01T00:00:00Z",
+            "value": 59
+          },
+          {
+            "date": "2025-01-01T00:00:00Z",
+            "value": 55
+          },
+          {
+            "date": "2025-02-01T00:00:00Z",
+            "value": 58
+          },
+          {
+            "date": "2025-03-01T00:00:00Z",
+            "value": 59
+          },
+          {
+            "date": "2025-04-01T00:00:00Z",
+            "value": 54
+          },
+          {
+            "date": "2025-05-01T00:00:00Z",
+            "value": 54
+          },
+          {
             "date": "2025-06-01T00:00:00Z",
-            "value": 50
+            "value": 51
           },
           {
             "date": "2025-07-01T00:00:00Z",
@@ -5900,23 +5900,23 @@
           },
           {
             "date": "2025-08-01T00:00:00Z",
-            "value": 57
+            "value": 62
           },
           {
             "date": "2025-09-01T00:00:00Z",
-            "value": 56
-          },
-          {
-            "date": "2025-10-01T00:00:00Z",
             "value": 57
           },
           {
+            "date": "2025-10-01T00:00:00Z",
+            "value": 56
+          },
+          {
             "date": "2025-11-01T00:00:00Z",
-            "value": 74
+            "value": 75
           },
           {
             "date": "2025-12-01T00:00:00Z",
-            "value": 58
+            "value": 59
           },
           {
             "date": "2026-01-01T00:00:00Z",
@@ -5924,19 +5924,19 @@
           },
           {
             "date": "2026-02-01T00:00:00Z",
-            "value": 48
+            "value": 46
           },
           {
             "date": "2026-03-01T00:00:00Z",
-            "value": 57
+            "value": 55
           },
           {
             "date": "2026-04-01T00:00:00Z",
-            "value": 70
+            "value": 68
           },
           {
             "date": "2026-05-01T00:00:00Z",
-            "value": 60
+            "value": 59
           },
           {
             "date": "2026-06-01T00:00:00Z",
@@ -5944,15 +5944,15 @@
           },
           {
             "date": "2026-07-01T00:00:00Z",
-            "value": 42
+            "value": 40
           },
           {
             "date": "2026-08-01T00:00:00Z",
-            "value": 42
+            "value": 43
           },
           {
             "date": "2026-09-01T00:00:00Z",
-            "value": 43
+            "value": 42
           },
           {
             "date": "2026-10-01T00:00:00Z",
@@ -5960,11 +5960,11 @@
           },
           {
             "date": "2026-11-01T00:00:00Z",
-            "value": 45
+            "value": 43
           },
           {
             "date": "2026-12-01T00:00:00Z",
-            "value": 36
+            "value": 38
           }
         ],
         "regions": [
@@ -5976,127 +5976,127 @@
           {
             "code": "EE",
             "name": "Estonia",
-            "value": 90
+            "value": 83
           },
           {
             "code": "MN",
             "name": "Mongolia",
-            "value": 79
-          },
-          {
-            "code": "MK",
-            "name": "North Macedonia",
-            "value": 64
+            "value": 77
           },
           {
             "code": "AE",
             "name": "United Arab Emirates",
-            "value": 63
+            "value": 57
           },
           {
             "code": "HK",
             "name": "Hong Kong",
-            "value": 49
-          },
-          {
-            "code": "FI",
-            "name": "Finland",
-            "value": 45
+            "value": 44
           },
           {
             "code": "JP",
             "name": "Japan",
-            "value": 45
+            "value": 42
           },
           {
             "code": "SG",
             "name": "Singapore",
-            "value": 45
-          },
-          {
-            "code": "KW",
-            "name": "Kuwait",
-            "value": 44
-          },
-          {
-            "code": "PL",
-            "name": "Poland",
-            "value": 43
-          },
-          {
-            "code": "QA",
-            "name": "Qatar",
-            "value": 43
+            "value": 41
           },
           {
             "code": "LT",
             "name": "Lithuania",
-            "value": 42
+            "value": 41
+          },
+          {
+            "code": "FI",
+            "name": "Finland",
+            "value": 41
+          },
+          {
+            "code": "KW",
+            "name": "Kuwait",
+            "value": 41
+          },
+          {
+            "code": "QA",
+            "name": "Qatar",
+            "value": 39
           },
           {
             "code": "SE",
             "name": "Sweden",
-            "value": 40
+            "value": 38
+          },
+          {
+            "code": "PL",
+            "name": "Poland",
+            "value": 37
           },
           {
             "code": "TW",
             "name": "Taiwan",
-            "value": 37
+            "value": 33
           },
           {
             "code": "NO",
             "name": "Norway",
-            "value": 36
+            "value": 33
           },
           {
             "code": "RS",
             "name": "Serbia",
-            "value": 36
+            "value": 33
           },
           {
             "code": "AU",
             "name": "Australia",
-            "value": 36
+            "value": 32
           },
           {
             "code": "SK",
             "name": "Slovakia",
-            "value": 35
+            "value": 32
           },
           {
             "code": "CA",
             "name": "Canada",
-            "value": 35
+            "value": 32
           },
           {
             "code": "HR",
             "name": "Croatia",
-            "value": 34
-          },
-          {
-            "code": "KR",
-            "name": "South Korea",
-            "value": 33
-          },
-          {
-            "code": "NZ",
-            "name": "New Zealand",
-            "value": 32
+            "value": 30
           },
           {
             "code": "KH",
             "name": "Cambodia",
-            "value": 32
+            "value": 30
+          },
+          {
+            "code": "NZ",
+            "name": "New Zealand",
+            "value": 30
+          },
+          {
+            "code": "KR",
+            "name": "South Korea",
+            "value": 29
           },
           {
             "code": "DK",
             "name": "Denmark",
-            "value": 29
+            "value": 27
+          },
+          {
+            "code": "NL",
+            "name": "Netherlands",
+            "value": 26
           }
         ],
         "summary": {
-          "current_index": 59,
-          "change_4w_pct": 20,
+          "current_index": 51,
+          "change_4w_pct": -8,
           "change_12w_pct": -13,
           "yoy_pct": -38,
           "peak_index_12m": 100,
@@ -6109,21 +6109,21 @@
       "query": "Innisfree",
       "geo": "JP",
       "geo_label": "일본",
-      "updated_at": "2026-12-28T02:17:21Z",
-      "delta": 0,
+      "updated_at": "2027-01-02T02:49:18Z",
+      "delta": -6,
       "trend": [
         0,
         0,
         0,
         0,
         0,
-        4,
-        4,
         0,
         0,
-        5,
-        5,
-        5
+        0,
+        0,
+        1,
+        4,
+        4
       ],
       "base": [
         0,
@@ -6131,27 +6131,19 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
-        2,
-        2,
-        2,
-        2,
-        2,
-        4
+        2
       ],
-      "trend_points": 35,
+      "trend_points": 16,
       "global": {
         "query": "Innisfree",
-        "updated_at": "2026-12-14T10:11:37Z",
+        "updated_at": "2027-01-02T02:52:45Z",
         "series_12m": [
-          {
-            "date": "2025-12-14T00:00:00Z",
-            "value": 40
-          },
-          {
-            "date": "2025-12-21T00:00:00Z",
-            "value": 38
-          },
           {
             "date": "2025-12-28T00:00:00Z",
             "value": 38
@@ -6162,11 +6154,11 @@
           },
           {
             "date": "2026-01-11T00:00:00Z",
-            "value": 39
+            "value": 40
           },
           {
             "date": "2026-01-18T00:00:00Z",
-            "value": 37
+            "value": 38
           },
           {
             "date": "2026-01-25T00:00:00Z",
@@ -6174,43 +6166,43 @@
           },
           {
             "date": "2026-02-01T00:00:00Z",
-            "value": 41
+            "value": 46
           },
           {
             "date": "2026-02-08T00:00:00Z",
-            "value": 42
+            "value": 40
           },
           {
             "date": "2026-02-15T00:00:00Z",
-            "value": 38
+            "value": 37
           },
           {
             "date": "2026-02-22T00:00:00Z",
-            "value": 44
+            "value": 43
           },
           {
             "date": "2026-03-01T00:00:00Z",
-            "value": 46
-          },
-          {
-            "date": "2026-03-08T00:00:00Z",
-            "value": 46
-          },
-          {
-            "date": "2026-03-15T00:00:00Z",
             "value": 47
           },
           {
+            "date": "2026-03-08T00:00:00Z",
+            "value": 45
+          },
+          {
+            "date": "2026-03-15T00:00:00Z",
+            "value": 46
+          },
+          {
             "date": "2026-03-22T00:00:00Z",
-            "value": 57
+            "value": 60
           },
           {
             "date": "2026-03-29T00:00:00Z",
-            "value": 92
+            "value": 93
           },
           {
             "date": "2026-04-05T00:00:00Z",
-            "value": 92
+            "value": 88
           },
           {
             "date": "2026-04-12T00:00:00Z",
@@ -6218,11 +6210,11 @@
           },
           {
             "date": "2026-04-19T00:00:00Z",
-            "value": 74
+            "value": 76
           },
           {
             "date": "2026-04-26T00:00:00Z",
-            "value": 69
+            "value": 66
           },
           {
             "date": "2026-05-03T00:00:00Z",
@@ -6230,31 +6222,31 @@
           },
           {
             "date": "2026-05-10T00:00:00Z",
-            "value": 79
+            "value": 76
           },
           {
             "date": "2026-05-17T00:00:00Z",
-            "value": 59
+            "value": 58
           },
           {
             "date": "2026-05-24T00:00:00Z",
-            "value": 55
-          },
-          {
-            "date": "2026-05-31T00:00:00Z",
-            "value": 52
-          },
-          {
-            "date": "2026-06-07T00:00:00Z",
-            "value": 52
-          },
-          {
-            "date": "2026-06-14T00:00:00Z",
             "value": 54
           },
           {
+            "date": "2026-05-31T00:00:00Z",
+            "value": 48
+          },
+          {
+            "date": "2026-06-07T00:00:00Z",
+            "value": 51
+          },
+          {
+            "date": "2026-06-14T00:00:00Z",
+            "value": 55
+          },
+          {
             "date": "2026-06-21T00:00:00Z",
-            "value": 57
+            "value": 56
           },
           {
             "date": "2026-06-28T00:00:00Z",
@@ -6262,7 +6254,7 @@
           },
           {
             "date": "2026-07-05T00:00:00Z",
-            "value": 44
+            "value": 40
           },
           {
             "date": "2026-07-12T00:00:00Z",
@@ -6274,7 +6266,7 @@
           },
           {
             "date": "2026-07-26T00:00:00Z",
-            "value": 40
+            "value": 39
           },
           {
             "date": "2026-08-02T00:00:00Z",
@@ -6282,7 +6274,7 @@
           },
           {
             "date": "2026-08-09T00:00:00Z",
-            "value": 42
+            "value": 39
           },
           {
             "date": "2026-08-16T00:00:00Z",
@@ -6290,7 +6282,7 @@
           },
           {
             "date": "2026-08-23T00:00:00Z",
-            "value": 49
+            "value": 45
           },
           {
             "date": "2026-08-30T00:00:00Z",
@@ -6298,11 +6290,11 @@
           },
           {
             "date": "2026-09-06T00:00:00Z",
-            "value": 48
+            "value": 46
           },
           {
             "date": "2026-09-13T00:00:00Z",
-            "value": 46
+            "value": 45
           },
           {
             "date": "2026-09-20T00:00:00Z",
@@ -6310,11 +6302,11 @@
           },
           {
             "date": "2026-09-27T00:00:00Z",
-            "value": 46
+            "value": 48
           },
           {
             "date": "2026-10-04T00:00:00Z",
-            "value": 38
+            "value": 37
           },
           {
             "date": "2026-10-11T00:00:00Z",
@@ -6326,7 +6318,7 @@
           },
           {
             "date": "2026-10-25T00:00:00Z",
-            "value": 36
+            "value": 35
           },
           {
             "date": "2026-11-01T00:00:00Z",
@@ -6334,7 +6326,7 @@
           },
           {
             "date": "2026-11-08T00:00:00Z",
-            "value": 34
+            "value": 33
           },
           {
             "date": "2026-11-15T00:00:00Z",
@@ -6342,33 +6334,41 @@
           },
           {
             "date": "2026-11-22T00:00:00Z",
-            "value": 38
+            "value": 37
           },
           {
             "date": "2026-11-29T00:00:00Z",
-            "value": 34
+            "value": 35
           },
           {
             "date": "2026-12-06T00:00:00Z",
+            "value": 31
+          },
+          {
+            "date": "2026-12-13T00:00:00Z",
             "value": 32
+          },
+          {
+            "date": "2026-12-20T00:00:00Z",
+            "value": 33
           }
         ],
         "series_5y": [
           {
             "date": "2022-01-01T00:00:00Z",
-            "value": 54
+            "value": 53
           },
           {
             "date": "2022-02-01T00:00:00Z",
-            "value": 58
+            "value": 57
           },
           {
             "date": "2022-03-01T00:00:00Z",
-            "value": 62
+            "value": 58
           },
           {
             "date": "2022-04-01T00:00:00Z",
-            "value": 62
+            "value": 60
           },
           {
             "date": "2022-05-01T00:00:00Z",
@@ -6376,35 +6376,35 @@
           },
           {
             "date": "2022-06-01T00:00:00Z",
-            "value": 59
+            "value": 58
           },
           {
             "date": "2022-07-01T00:00:00Z",
-            "value": 64
+            "value": 63
           },
           {
             "date": "2022-08-01T00:00:00Z",
-            "value": 73
+            "value": 74
           },
           {
             "date": "2022-09-01T00:00:00Z",
-            "value": 70
+            "value": 71
           },
           {
             "date": "2022-10-01T00:00:00Z",
-            "value": 58
+            "value": 57
           },
           {
             "date": "2022-11-01T00:00:00Z",
-            "value": 59
+            "value": 58
           },
           {
             "date": "2022-12-01T00:00:00Z",
-            "value": 61
+            "value": 60
           },
           {
             "date": "2023-01-01T00:00:00Z",
-            "value": 58
+            "value": 56
           },
           {
             "date": "2023-02-01T00:00:00Z",
@@ -6412,23 +6412,23 @@
           },
           {
             "date": "2023-03-01T00:00:00Z",
-            "value": 65
+            "value": 64
           },
           {
             "date": "2023-04-01T00:00:00Z",
-            "value": 56
+            "value": 57
           },
           {
             "date": "2023-05-01T00:00:00Z",
-            "value": 53
+            "value": 52
           },
           {
             "date": "2023-06-01T00:00:00Z",
-            "value": 56
+            "value": 59
           },
           {
             "date": "2023-07-01T00:00:00Z",
-            "value": 59
+            "value": 60
           },
           {
             "date": "2023-08-01T00:00:00Z",
@@ -6436,7 +6436,7 @@
           },
           {
             "date": "2023-09-01T00:00:00Z",
-            "value": 58
+            "value": 60
           },
           {
             "date": "2023-10-01T00:00:00Z",
@@ -6444,23 +6444,23 @@
           },
           {
             "date": "2023-11-01T00:00:00Z",
-            "value": 51
+            "value": 49
           },
           {
             "date": "2023-12-01T00:00:00Z",
-            "value": 49
-          },
-          {
-            "date": "2024-01-01T00:00:00Z",
             "value": 46
           },
           {
+            "date": "2024-01-01T00:00:00Z",
+            "value": 47
+          },
+          {
             "date": "2024-02-01T00:00:00Z",
-            "value": 48
+            "value": 47
           },
           {
             "date": "2024-03-01T00:00:00Z",
-            "value": 49
+            "value": 47
           },
           {
             "date": "2024-04-01T00:00:00Z",
@@ -6480,11 +6480,11 @@
           },
           {
             "date": "2024-08-01T00:00:00Z",
-            "value": 51
+            "value": 49
           },
           {
             "date": "2024-09-01T00:00:00Z",
-            "value": 47
+            "value": 49
           },
           {
             "date": "2024-10-01T00:00:00Z",
@@ -6492,19 +6492,19 @@
           },
           {
             "date": "2024-11-01T00:00:00Z",
-            "value": 43
+            "value": 44
           },
           {
             "date": "2024-12-01T00:00:00Z",
-            "value": 43
+            "value": 42
           },
           {
             "date": "2025-01-01T00:00:00Z",
-            "value": 41
+            "value": 40
           },
           {
             "date": "2025-02-01T00:00:00Z",
-            "value": 41
+            "value": 42
           },
           {
             "date": "2025-03-01T00:00:00Z",
@@ -6516,11 +6516,11 @@
           },
           {
             "date": "2025-05-01T00:00:00Z",
-            "value": 42
+            "value": 41
           },
           {
             "date": "2025-06-01T00:00:00Z",
-            "value": 42
+            "value": 41
           },
           {
             "date": "2025-07-01T00:00:00Z",
@@ -6528,19 +6528,19 @@
           },
           {
             "date": "2025-08-01T00:00:00Z",
-            "value": 58
+            "value": 56
           },
           {
             "date": "2025-09-01T00:00:00Z",
-            "value": 52
+            "value": 53
           },
           {
             "date": "2025-10-01T00:00:00Z",
-            "value": 46
+            "value": 47
           },
           {
             "date": "2025-11-01T00:00:00Z",
-            "value": 47
+            "value": 46
           },
           {
             "date": "2025-12-01T00:00:00Z",
@@ -6552,7 +6552,7 @@
           },
           {
             "date": "2026-02-01T00:00:00Z",
-            "value": 41
+            "value": 42
           },
           {
             "date": "2026-03-01T00:00:00Z",
@@ -6560,11 +6560,11 @@
           },
           {
             "date": "2026-04-01T00:00:00Z",
-            "value": 84
+            "value": 82
           },
           {
             "date": "2026-05-01T00:00:00Z",
-            "value": 65
+            "value": 63
           },
           {
             "date": "2026-06-01T00:00:00Z",
@@ -6572,11 +6572,11 @@
           },
           {
             "date": "2026-07-01T00:00:00Z",
-            "value": 41
+            "value": 40
           },
           {
             "date": "2026-08-01T00:00:00Z",
-            "value": 45
+            "value": 43
           },
           {
             "date": "2026-09-01T00:00:00Z",
@@ -6584,7 +6584,7 @@
           },
           {
             "date": "2026-10-01T00:00:00Z",
-            "value": 36
+            "value": 35
           },
           {
             "date": "2026-11-01T00:00:00Z",
@@ -6604,22 +6604,22 @@
           {
             "code": "TW",
             "name": "Taiwan",
-            "value": 77
+            "value": 80
           },
           {
             "code": "HK",
             "name": "Hong Kong",
-            "value": 64
+            "value": 65
+          },
+          {
+            "code": "IE",
+            "name": "Ireland",
+            "value": 46
           },
           {
             "code": "MY",
             "name": "Malaysia",
             "value": 45
-          },
-          {
-            "code": "IE",
-            "name": "Ireland",
-            "value": 44
           },
           {
             "code": "LA",
@@ -6629,26 +6629,26 @@
           {
             "code": "SH",
             "name": "St. Helena, Ascension & Tristan da Cunha",
-            "value": 29
+            "value": 31
           },
           {
             "code": "KH",
             "name": "Cambodia",
-            "value": 28
+            "value": 29
           },
           {
             "code": "VN",
             "name": "Vietnam",
-            "value": 26
-          },
-          {
-            "code": "AU",
-            "name": "Australia",
-            "value": 22
+            "value": 28
           },
           {
             "code": "KR",
             "name": "South Korea",
+            "value": 22
+          },
+          {
+            "code": "AU",
+            "name": "Australia",
             "value": 22
           },
           {
@@ -6659,7 +6659,7 @@
           {
             "code": "US",
             "name": "United States",
-            "value": 19
+            "value": 21
           },
           {
             "code": "PH",
@@ -6689,21 +6689,21 @@
           {
             "code": "IN",
             "name": "India",
-            "value": 10
-          },
-          {
-            "code": "GB",
-            "name": "United Kingdom",
-            "value": 7
+            "value": 9
           },
           {
             "code": "BD",
             "name": "Bangladesh",
-            "value": 7
+            "value": 8
           },
           {
             "code": "AE",
             "name": "United Arab Emirates",
+            "value": 7
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
             "value": 7
           },
           {
@@ -6714,18 +6714,18 @@
           {
             "code": "KZ",
             "name": "Kazakhstan",
-            "value": 4
+            "value": 5
           },
           {
-            "code": "DK",
-            "name": "Denmark",
+            "code": "CZ",
+            "name": "Czechia",
             "value": 4
           }
         ],
         "summary": {
-          "current_index": 34,
-          "change_4w_pct": -2,
-          "change_12w_pct": -9,
+          "current_index": 33,
+          "change_4w_pct": -6,
+          "change_12w_pct": -28,
           "yoy_pct": -23,
           "peak_index_12m": 100,
           "region_count": 25,
@@ -6737,21 +6737,21 @@
       "query": "JUNG SAEM MOOL",
       "geo": "JP",
       "geo_label": "일본",
-      "updated_at": "2026-12-28T02:17:21Z",
-      "delta": 0,
+      "updated_at": "2027-01-02T02:49:18Z",
+      "delta": 23,
       "trend": [
         0,
         0,
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
+        4,
         0,
         4,
-        4
+        0,
+        1,
+        4,
+        5
       ],
       "base": [
         0,
@@ -6759,15 +6759,15 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
+        1,
+        2,
+        2,
+        1,
+        2,
         2
       ],
-      "trend_points": 18,
+      "trend_points": 30,
       "global": {
         "query": "JUNG SAEM MOOL",
         "updated_at": "2026-12-16T09:58:07Z",
@@ -21508,24 +21508,23 @@
   "last_run": {
     "status": "partial",
     "updated_ids": [
-      "medicube",
-      "cosrx",
-      "laneige",
-      "roundlab",
-      "anua",
-      "anuaheart",
-      "melona",
-      "buldakcarbonara"
+      "shin",
+      "turtlechips",
+      "bibigomandu",
+      "tirtircushion",
+      "tirtir",
+      "innisfree",
+      "jsm"
     ],
     "global_updated_ids": [
-      "bibigomandu",
-      "tirtircushion"
+      "tirtir",
+      "innisfree"
     ],
     "errors": [
-      "batch 0: aprilskin: usable trend points not returned",
-      "batch 0: ager: usable trend points not returned"
+      "batch 3: vt: usable trend points not returned",
+      "batch 3: dalba: usable trend points not returned"
     ],
     "total_batches": 10
   },
-  "next_global_item": 14
+  "next_global_item": 16
 }
